@@ -1,6 +1,6 @@
 # POS System &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sup><sub>2026.04</sub></sup>
 
-Flet과 SQLite로 만든 편의점 POS · 관리자 시스템.
+Flet과 SQLite로 만든 마트 포스기 · 관리자 시스템.
 
 POS 모드에서 상품을 담아 결제하고, ADMIN 모드에서 상품 가격 · 재고를 수정하고 매출을 확인.
 

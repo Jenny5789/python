@@ -3,6 +3,25 @@
 파이썬 이론으로 배운 내용을 Flet 데스크톱 앱 6개로 만들어 본 프로젝트 모음입니다.<br>
 이벤트 처리 → 상태 관리 → 클래스 → DB 연동 순서로 연습했습니다.
 
+<table width="100%">
+<tr>
+<td width="16%" align="center"><a href="./up_down_game/"><sub>UP-DOWN</sub></a></td>
+<td width="16%" align="center"><a href="./RSP_game/"><sub>가위바위보</sub></a></td>
+<td width="16%" align="center"><a href="./phonenumber_book/"><sub>전화번호부</sub></a></td>
+<td width="16%" align="center"><a href="./Calculator/"><sub>숫자 계산기</sub></a></td>
+<td width="16%" align="center"><a href="./Bowling_score/"><sub>볼링 점수</sub></a></td>
+<td width="16%" align="center"><a href="./POS_system/"><sub>마트 포스기</sub></a></td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="./images/thumb_updown.png" width="100%" alt="UP-DOWN"></td>
+<td align="center" valign="top"><img src="./images/thumb_rsp.png" width="100%" alt="가위바위보"></td>
+<td align="center" valign="top"><img src="./images/thumb_phonebook.png" width="100%" alt="전화번호부"></td>
+<td align="center" valign="top"><img src="./images/thumb_calculator.png" width="100%" alt="숫자 계산기"></td>
+<td align="center" valign="top"><img src="./images/thumb_bowling.png" width="100%" alt="볼링 점수"></td>
+<td align="center" valign="top"><img src="./images/thumb_pos.png" width="100%" alt="마트 포스기"></td>
+</tr>
+</table>
+
 ---
 
 ## 🔢 UP-DOWN Game
@@ -92,7 +111,7 @@
 
 ## 🛒 POS System
 
-> 편의점 POS와 관리자 화면을 갖춘 판매 시스템 *(SQLite · 집계 쿼리)*
+> 마트 포스기와 관리자 화면을 갖춘 판매 시스템 *(SQLite · 집계 쿼리)*
 >
 > - 핵심: 딕셔너리로 설계한 장바구니 · 매출 시스템을 SQLite DB 연동 앱으로 확장
 >
